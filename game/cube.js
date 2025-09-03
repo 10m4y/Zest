@@ -40,7 +40,7 @@ export class Cube {
 
     try {
       const defaultTexture = await textureLoader.loadAsync(
-        "./assets/blocky-chars/Skins/Basic/skin_man.png"
+        "/assets/blocky-chars/Skins/Basic/skin_man.png"
       );
       defaultTexture.colorSpace = THREE.SRGBColorSpace;
 
@@ -50,7 +50,7 @@ export class Cube {
       });
 
       const model = await objLoader.loadAsync(
-        "./assets/blocky-chars/Models/Non-rigged/basicCharacter.obj"
+        "/assets/blocky-chars/Models/Non-rigged/basicCharacter.obj"
       );
 
       model.traverse((child) => {

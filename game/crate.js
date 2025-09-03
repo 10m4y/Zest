@@ -6,7 +6,7 @@ export class Crate {
     this.skinCode = skinCode;
 
     const textureLoader = new THREE.TextureLoader();
-    const crateTexture = textureLoader.load("../assets/textures/crate.gif");
+    const crateTexture = textureLoader.load("/assets/textures/crate.gif");
     crateTexture.wrapS = THREE.RepeatWrapping;
     crateTexture.wrapT = THREE.RepeatWrapping;
 

@@ -36,7 +36,7 @@ export class World {
   async loadTerrain() {
     const loader = new GLTFLoader();
     try {
-      const gltf = await loader.loadAsync("../assets/Nature.glb");
+      const gltf = await loader.loadAsync("/assets/Nature.glb");
       this.terrain = gltf.scene;
       this.terrain.name = "terrain";
       this.terrain.traverse(child => {
